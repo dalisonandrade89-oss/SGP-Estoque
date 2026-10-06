@@ -8,6 +8,36 @@ no rodapé da barra lateral), incrementando o último número a cada modificaç�
 
 ---
 
+## [01.01.08]
+
+### Added
+- **Exportar Planilha** do Dashboard agora gera o arquivo `.xlsx` com três abas:
+  - **Prêmio Mensal** — resumo do prêmio por colaborador (como antes);
+  - **Inventários** — todos os inventários diários do período de apuração (data,
+    referências contadas/planejadas, participantes, status e observações), com total
+    de lançamentos e de concluídos;
+  - **Tarefas Extras** — todas as tarefas extras do período de apuração (data,
+    colaborador, turno, descrição, status, qualidade e observações), com total de
+    lançamentos e de concluídas.
+  As duas novas abas usam exatamente o mesmo período (início/fim) configurado no
+  Dashboard.
+
+### Changed
+- Status de presença **"Férias"** renomeado para **"Feriado/Férias"** em todos os
+  lugares do sistema: opção do lançamento de presença, badge da tabela, texto
+  explicativo da aba Presenças, detalhe dos cards do Dashboard e colunas da planilha
+  exportada ("Dias de Feriado/Férias", "Dias no Período (descontando feriado/férias)").
+  A regra de cálculo não muda: o dia continua neutro para a assiduidade.
+- Migração automática: lançamentos antigos com status "Férias" são convertidos para
+  "Feriado/Férias" ao abrir o app, ao importar um backup `.json` e ao conectar um
+  arquivo de dados. Nenhuma ação manual é necessária.
+
+### Fixed
+- O arquivo `.html` da versão 01.01.06 ainda trazia o cadastro padrão da equipe com
+  nomes reais; esta versão aplica de fato os nomes fictícios declarados na 01.01.07.
+
+---
+
 ## [01.01.07]
 
 ### Changed

@@ -45,6 +45,9 @@ prêmio mensal de cada colaborador com base em critérios ponderados e dinâmico
 - Ordenação por nome ou por nota do prêmio, crescente/decrescente.
 - Período de apuração configurável, com contagem automática de dias.
 - Exportação em **.txt**, **PDF** (via impressão do navegador) e **planilha .xlsx**.
+- A planilha `.xlsx` traz três abas: **Prêmio Mensal** (resumo por colaborador),
+  **Inventários** e **Tarefas Extras** — estas duas com todos os lançamentos do mesmo
+  período de apuração configurado no Dashboard.
 
 ### ✓ Atividades
 - Visão consolidada de tudo que a equipe executou no período — inventário diário e
@@ -60,9 +63,10 @@ prêmio mensal de cada colaborador com base em critérios ponderados e dinâmico
 
 ### 🕐 Presenças
 - Lançamento diário de presença por colaborador, com status (Presente, Falta, Falta
-  Justificada, Atraso, **Férias**) e nota opcional de comportamento (1–5).
-- **Férias são neutras**: não contam como falta nem como presença — o dia sai do
-  denominador do cálculo de assiduidade.
+  Justificada, Atraso, **Feriado/Férias**) e nota opcional de comportamento (1–5).
+- **Feriado/Férias são neutros**: não contam como falta nem como presença — o dia sai
+  do denominador do cálculo de assiduidade. Lançamentos antigos com o status "Férias"
+  são convertidos automaticamente para "Feriado/Férias".
 - **Fins de semana são neutros por padrão**: sábado e domingo não entram na conta de
   assiduidade, a menos que exista um lançamento de presença naquele dia específico
   (ou seja, a pessoa foi chamada a trabalhar excepcionalmente).
@@ -125,15 +129,15 @@ nem inventário a ele no período), o peso desse critério é **redistribuído
 proporcionalmente** entre os critérios que se aplicam, em vez de simplesmente zerar a
 nota. Ninguém é penalizado por não ter recebido uma oportunidade.
 
-### Dias úteis: fins de semana e férias são neutros
+### Dias úteis: fins de semana e feriado/férias são neutros
 
 O denominador de assiduidade não conta todos os dias corridos do período. A regra é:
 
 - **Segunda a sexta**: sempre contam.
 - **Sábado e domingo**: só contam se existir um lançamento de presença da pessoa
   naquele dia específico (ou seja, ela foi chamada a trabalhar excepcionalmente).
-- **Dias marcados como "Férias"**: são descontados do total — não contam contra a
-  assiduidade.
+- **Dias marcados como "Feriado/Férias"**: são descontados do total — não contam
+  contra a assiduidade.
 
 ---
 
