@@ -40,8 +40,8 @@ prêmio mensal de cada colaborador com base em critérios ponderados e dinâmico
 ### 📊 Dashboard
 - Cálculo automático da nota final do prêmio de cada colaborador, com **pesos dinâmicos**
   (veja a seção de cálculo abaixo).
-- Duas visualizações: **cards** (um cartão por colaborador) e **lista** (compacta,
-  ocupando toda a largura da tela).
+- Duas visualizações: **lista** (padrão; compacta, ocupando toda a largura da tela) e
+  **cards** (um cartão por colaborador).
 - Ordenação por nome ou por nota do prêmio, crescente/decrescente.
 - Período de apuração configurável, com contagem automática de dias.
 - Exportação em **.txt**, **PDF** (via impressão do navegador) e **planilha .xlsx**.
@@ -84,6 +84,10 @@ prêmio mensal de cada colaborador com base em critérios ponderados e dinâmico
   qualidade (1–5) quando concluídas.
 - Filtro por data, colaborador, status e qualidade.
 
+### 🏷️ Versão
+- A versão aparece no rodapé do menu lateral (`V AA.MM.PP`). Clicar nela abre o histórico
+  de versões em uma janela centralizada.
+
 ### 💾 Backup e sincronização
 - **Exportar / Importar `.json`** — backup manual completo de todos os dados.
 - **Conectar arquivo de dados** — em navegadores compatíveis (Chrome, Edge, Opera),
@@ -96,7 +100,7 @@ prêmio mensal de cada colaborador com base em critérios ponderados e dinâmico
 
 ## Como usar
 
-1. Baixe o arquivo `SGP-Estoque.html` deste repositório.
+1. Baixe o arquivo `SGP_Estoque.html` deste repositório.
 2. Dê duplo clique nele — abre direto no seu navegador padrão.
 3. Cadastre sua equipe na aba **Equipe**.
 4. Lance presenças, inventário e tarefas extras nas abas correspondentes, no dia a dia.
@@ -170,7 +174,7 @@ onde o arquivo foi aberto. Isso significa:
 
 ```
 .
-├── SGP-Estoque.html   # aplicativo completo — HTML, CSS e JS em um único arquivo
+├── SGP_Estoque.html   # aplicativo completo — HTML, CSS e JS em um único arquivo
 └── README.md
 ```
 
@@ -187,7 +191,7 @@ Como é um arquivo único, "rodar localmente" é simplesmente abrir o `.html` no
 navegador. Para desenvolver:
 
 1. Clone o repositório.
-2. Edite `SGP-Estoque.html` no seu editor de preferência.
+2. Edite `SGP_Estoque.html` no seu editor de preferência.
 3. Abra o arquivo no navegador para testar — recarregue a página a cada alteração.
 
 Sugestões de melhoria, correções de bugs e pull requests são bem-vindos. Ao propor

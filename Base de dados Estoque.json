@@ -1,0 +1,4819 @@
+{
+  "equipe": [
+    {
+      "nome": "Dalison",
+      "funcao": "Analista de Estoque",
+      "turno": "2º Turno",
+      "valorBase": 250
+    },
+    {
+      "nome": "Luiz",
+      "funcao": "Operador de Empilhadeira",
+      "turno": "2º Turno",
+      "valorBase": 250
+    },
+    {
+      "nome": "Clebson",
+      "funcao": "Operador de Empilhadeira",
+      "turno": "3º Turno",
+      "valorBase": 250
+    },
+    {
+      "nome": "Maike Jones",
+      "funcao": "Analista de Estoque",
+      "turno": "1º Turno",
+      "valorBase": 250
+    },
+    {
+      "nome": "Peterson",
+      "funcao": "Operador de Empilhadeira",
+      "turno": "1º Turno",
+      "valorBase": 250
+    }
+  ],
+  "presencas": [
+    {
+      "id": 1,
+      "data": "2026-08-19",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 2,
+      "data": "2026-08-19",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 3,
+      "data": "2026-08-19",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 4,
+      "data": "2026-08-19",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 5,
+      "data": "2026-08-18",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 6,
+      "data": "2026-08-18",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 7,
+      "data": "2026-08-18",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 8,
+      "data": "2026-08-18",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 9,
+      "data": "2026-08-18",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 10,
+      "data": "2026-08-19",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 11,
+      "data": "2026-08-20",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 12,
+      "data": "2026-08-20",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 13,
+      "data": "2026-08-20",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 14,
+      "data": "2026-08-20",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 15,
+      "data": "2026-08-20",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 16,
+      "data": "2026-08-21",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 17,
+      "data": "2026-08-21",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 18,
+      "data": "2026-08-21",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 19,
+      "data": "2026-08-21",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 20,
+      "data": "2026-08-24",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 21,
+      "data": "2026-08-24",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 22,
+      "data": "2026-08-24",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 23,
+      "data": "2026-08-24",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 24,
+      "data": "2026-08-25",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 25,
+      "data": "2026-08-25",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 26,
+      "data": "2026-08-25",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 27,
+      "data": "2026-08-25",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 28,
+      "data": "2026-08-26",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 29,
+      "data": "2026-08-26",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 30,
+      "data": "2026-08-26",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 31,
+      "data": "2026-08-26",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 32,
+      "data": "2026-08-27",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 33,
+      "data": "2026-08-27",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 34,
+      "data": "2026-08-27",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 35,
+      "data": "2026-08-27",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 36,
+      "data": "2026-08-28",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 37,
+      "data": "2026-08-28",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 38,
+      "data": "2026-08-28",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 39,
+      "data": "2026-08-28",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 40,
+      "data": "2026-08-31",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 41,
+      "data": "2026-08-31",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 42,
+      "data": "2026-08-31",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 43,
+      "data": "2026-08-31",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 44,
+      "data": "2026-09-01",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 45,
+      "data": "2026-09-01",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 46,
+      "data": "2026-09-01",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 47,
+      "data": "2026-09-01",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 48,
+      "data": "2026-09-02",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 49,
+      "data": "2026-09-02",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 50,
+      "data": "2026-09-02",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 51,
+      "data": "2026-09-02",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 56,
+      "data": "2026-09-03",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 57,
+      "data": "2026-09-03",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 58,
+      "data": "2026-09-03",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 59,
+      "data": "2026-09-03",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 60,
+      "data": "2026-09-04",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 61,
+      "data": "2026-09-04",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 62,
+      "data": "2026-09-04",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 63,
+      "data": "2026-09-04",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 64,
+      "data": "2026-09-08",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 65,
+      "data": "2026-09-08",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 66,
+      "data": "2026-09-08",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 67,
+      "data": "2026-09-07",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": "Dia da independencia da república"
+    },
+    {
+      "id": 68,
+      "data": "2026-09-08",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 69,
+      "data": "2026-09-07",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": "Dia da independencia da república"
+    },
+    {
+      "id": 70,
+      "data": "2026-09-07",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": "Dia da independencia da república"
+    },
+    {
+      "id": 71,
+      "data": "2026-09-07",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": "Dia da independencia da república"
+    },
+    {
+      "id": 72,
+      "data": "2026-09-09",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 73,
+      "data": "2026-09-09",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 74,
+      "data": "2026-09-09",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 75,
+      "data": "2026-09-09",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 76,
+      "data": "2026-09-10",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 77,
+      "data": "2026-09-10",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": "Ficou na produção o turno todo"
+    },
+    {
+      "id": 78,
+      "data": "2026-09-10",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 79,
+      "data": "2026-09-10",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 80,
+      "data": "2026-09-11",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 81,
+      "data": "2026-09-11",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 82,
+      "data": "2026-09-11",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 83,
+      "data": "2026-09-11",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 84,
+      "data": "2026-09-14",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 85,
+      "data": "2026-09-14",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 86,
+      "data": "2026-09-14",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 87,
+      "data": "2026-09-14",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 88,
+      "data": "2026-09-15",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 89,
+      "data": "2026-09-15",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 90,
+      "data": "2026-09-15",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 91,
+      "data": "2026-09-15",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 92,
+      "data": "2026-09-16",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 93,
+      "data": "2026-09-16",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 94,
+      "data": "2026-09-16",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 95,
+      "data": "2026-09-16",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 96,
+      "data": "2026-09-17",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 97,
+      "data": "2026-09-17",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 98,
+      "data": "2026-09-17",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 99,
+      "data": "2026-09-17",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 100,
+      "data": "2026-09-18",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 101,
+      "data": "2026-09-18",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 102,
+      "data": "2026-09-18",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 103,
+      "data": "2026-09-18",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 104,
+      "data": "2026-09-21",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 105,
+      "data": "2026-09-21",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 106,
+      "data": "2026-09-21",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 107,
+      "data": "2026-09-21",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 108,
+      "data": "2026-09-22",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 109,
+      "data": "2026-09-22",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 110,
+      "data": "2026-09-22",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 111,
+      "data": "2026-09-22",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 112,
+      "data": "2026-09-23",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 113,
+      "data": "2026-09-23",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 114,
+      "data": "2026-09-23",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 115,
+      "data": "2026-09-23",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 116,
+      "data": "2026-09-24",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 117,
+      "data": "2026-09-24",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 118,
+      "data": "2026-09-24",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 119,
+      "data": "2026-09-24",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 120,
+      "data": "2026-09-25",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 121,
+      "data": "2026-09-25",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 122,
+      "data": "2026-09-25",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 123,
+      "data": "2026-09-25",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 124,
+      "data": "2026-09-28",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 125,
+      "data": "2026-09-28",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 126,
+      "data": "2026-09-28",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 127,
+      "data": "2026-09-28",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 128,
+      "data": "2026-09-29",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 129,
+      "data": "2026-09-29",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 130,
+      "data": "2026-09-29",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 131,
+      "data": "2026-09-29",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 132,
+      "data": "2026-09-30",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 133,
+      "data": "2026-09-30",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 134,
+      "data": "2026-09-30",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 135,
+      "data": "2026-09-30",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 136,
+      "data": "2026-10-01",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 137,
+      "data": "2026-10-01",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 138,
+      "data": "2026-10-01",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 139,
+      "data": "2026-10-01",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 140,
+      "data": "2026-10-02",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 141,
+      "data": "2026-10-02",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 4,
+      "obs": "Voltou a ter atritos com a Gislaine e Carlos"
+    },
+    {
+      "id": 142,
+      "data": "2026-10-02",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 143,
+      "data": "2026-10-02",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 144,
+      "data": "2026-10-05",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 145,
+      "data": "2026-10-05",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 146,
+      "data": "2026-10-05",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 147,
+      "data": "2026-10-05",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 148,
+      "data": "2026-10-06",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 149,
+      "data": "2026-10-06",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 150,
+      "data": "2026-10-06",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 151,
+      "data": "2026-10-06",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 152,
+      "data": "2026-10-07",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 153,
+      "data": "2026-10-07",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 154,
+      "data": "2026-10-07",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 155,
+      "data": "2026-10-07",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 156,
+      "data": "2026-10-01",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 157,
+      "data": "2026-10-02",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 158,
+      "data": "2026-10-05",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 159,
+      "data": "2026-10-06",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 160,
+      "data": "2026-10-07",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 161,
+      "data": "2026-10-08",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 162,
+      "data": "2026-10-08",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 163,
+      "data": "2026-10-08",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 164,
+      "data": "2026-10-08",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 165,
+      "data": "2026-10-08",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 166,
+      "data": "2026-10-09",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 167,
+      "data": "2026-10-09",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 168,
+      "data": "2026-10-09",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 169,
+      "data": "2026-10-09",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 170,
+      "data": "2026-10-09",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 171,
+      "data": "2026-10-13",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 172,
+      "data": "2026-10-13",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 173,
+      "data": "2026-10-13",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 174,
+      "data": "2026-10-13",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 175,
+      "data": "2026-10-13",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 176,
+      "data": "2026-10-12",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 177,
+      "data": "2026-10-12",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 178,
+      "data": "2026-10-12",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 179,
+      "data": "2026-10-12",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 180,
+      "data": "2026-10-12",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 181,
+      "data": "2026-10-14",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 182,
+      "data": "2026-10-14",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 183,
+      "data": "2026-10-14",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 184,
+      "data": "2026-10-14",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 185,
+      "data": "2026-10-14",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 186,
+      "data": "2026-10-15",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 187,
+      "data": "2026-10-15",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": "Saiu as 13:00 para ir ao médico."
+    },
+    {
+      "id": 188,
+      "data": "2026-10-15",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 189,
+      "data": "2026-10-15",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 190,
+      "data": "2026-10-15",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 192,
+      "data": "2026-10-16",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 193,
+      "data": "2026-10-16",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 194,
+      "data": "2026-10-16",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 195,
+      "data": "2026-10-16",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 196,
+      "data": "2026-10-16",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 197,
+      "data": "2026-10-19",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 199,
+      "data": "2026-10-19",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 200,
+      "data": "2026-10-19",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 201,
+      "data": "2026-10-19",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 204,
+      "data": "2026-10-20",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 205,
+      "data": "2026-10-20",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 206,
+      "data": "2026-10-20",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 207,
+      "data": "2026-10-20",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 208,
+      "data": "2026-10-21",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 209,
+      "data": "2026-10-21",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 210,
+      "data": "2026-10-21",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 211,
+      "data": "2026-10-21",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 212,
+      "data": "2026-10-21",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 213,
+      "data": "2026-10-19",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Falta",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 214,
+      "data": "2026-10-20",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Falta",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 215,
+      "data": "2026-10-22",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 216,
+      "data": "2026-10-22",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 217,
+      "data": "2026-10-22",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 218,
+      "data": "2026-10-22",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 219,
+      "data": "2026-10-22",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 220,
+      "data": "2026-10-23",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 221,
+      "data": "2026-10-23",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 222,
+      "data": "2026-10-23",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 223,
+      "data": "2026-10-23",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 224,
+      "data": "2026-10-23",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 225,
+      "data": "2026-10-26",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 226,
+      "data": "2026-10-26",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 227,
+      "data": "2026-10-26",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 228,
+      "data": "2026-10-26",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 229,
+      "data": "2026-10-26",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 230,
+      "data": "2026-10-28",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Falta Justificada",
+      "notaComportamento": 0,
+      "obs": "Levou Antony no pronto socorro da Unicamp"
+    },
+    {
+      "id": 231,
+      "data": "2026-10-28",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 232,
+      "data": "2026-10-28",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 233,
+      "data": "2026-10-28",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 234,
+      "data": "2026-10-28",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 235,
+      "data": "2026-10-29",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 236,
+      "data": "2026-10-29",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 237,
+      "data": "2026-10-29",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 238,
+      "data": "2026-10-29",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 239,
+      "data": "2026-10-29",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 240,
+      "data": "2026-10-27",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 241,
+      "data": "2026-10-27",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 242,
+      "data": "2026-10-27",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 243,
+      "data": "2026-10-27",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 244,
+      "data": "2026-10-27",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 245,
+      "data": "2026-10-30",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 246,
+      "data": "2026-10-30",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Falta",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 247,
+      "data": "2026-10-30",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 248,
+      "data": "2026-10-30",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 249,
+      "data": "2026-10-30",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 250,
+      "data": "2026-11-03",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 251,
+      "data": "2026-11-03",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Falta",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 252,
+      "data": "2026-11-03",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 253,
+      "data": "2026-11-03",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 254,
+      "data": "2026-11-03",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 255,
+      "data": "2026-11-02",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": "Finados"
+    },
+    {
+      "id": 256,
+      "data": "2026-11-02",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": "Finados"
+    },
+    {
+      "id": 257,
+      "data": "2026-11-02",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": "Finados"
+    },
+    {
+      "id": 258,
+      "data": "2026-11-02",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": "Finados"
+    },
+    {
+      "id": 259,
+      "data": "2026-11-02",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": "Finados"
+    },
+    {
+      "id": 260,
+      "data": "2026-11-04",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 261,
+      "data": "2026-11-04",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 262,
+      "data": "2026-11-04",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 263,
+      "data": "2026-11-04",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 264,
+      "data": "2026-11-04",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Falta",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 265,
+      "data": "2026-11-05",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 266,
+      "data": "2026-11-05",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Falta",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 267,
+      "data": "2026-11-05",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 268,
+      "data": "2026-11-05",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 269,
+      "data": "2026-11-05",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 270,
+      "data": "2026-11-06",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 271,
+      "data": "2026-11-06",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 272,
+      "data": "2026-11-06",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Falta",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 273,
+      "data": "2026-11-06",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 274,
+      "data": "2026-11-06",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 275,
+      "data": "2026-11-10",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 276,
+      "data": "2026-11-10",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Falta",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 277,
+      "data": "2026-11-10",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 278,
+      "data": "2026-11-10",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 279,
+      "data": "2026-11-10",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 280,
+      "data": "2026-11-09",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 282,
+      "data": "2026-11-09",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 283,
+      "data": "2026-11-09",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 284,
+      "data": "2026-11-09",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 285,
+      "data": "2026-11-09",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Falta",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 286,
+      "data": "2026-11-11",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 287,
+      "data": "2026-11-11",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Falta",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 288,
+      "data": "2026-11-11",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 289,
+      "data": "2026-11-11",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 290,
+      "data": "2026-11-11",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 291,
+      "data": "2026-11-11",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 292,
+      "data": "2026-11-12",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 293,
+      "data": "2026-11-12",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 294,
+      "data": "2026-11-12",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 295,
+      "data": "2026-11-12",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 296,
+      "data": "2026-11-12",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 297,
+      "data": "2026-11-12",
+      "colaborador": "Verônica",
+      "turno": "1º Turno",
+      "status": "Falta",
+      "notaComportamento": 0,
+      "obs": ""
+    },
+    {
+      "id": 298,
+      "data": "2026-11-13",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 299,
+      "data": "2026-11-13",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 300,
+      "data": "2026-11-13",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 301,
+      "data": "2026-11-13",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 302,
+      "data": "2026-11-13",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 303,
+      "data": "2026-11-16",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 304,
+      "data": "2026-11-16",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 305,
+      "data": "2026-11-16",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 306,
+      "data": "2026-11-16",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 307,
+      "data": "2026-11-16",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 308,
+      "data": "2026-11-17",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 309,
+      "data": "2026-11-17",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 310,
+      "data": "2026-11-17",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 311,
+      "data": "2026-11-17",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 313,
+      "data": "2026-11-18",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 314,
+      "data": "2026-11-17",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 315,
+      "data": "2026-11-18",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 316,
+      "data": "2026-11-18",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 317,
+      "data": "2026-11-18",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 318,
+      "data": "2026-11-18",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 319,
+      "data": "2026-11-19",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 320,
+      "data": "2026-11-19",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 321,
+      "data": "2026-11-19",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 322,
+      "data": "2026-11-19",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 323,
+      "data": "2026-11-19",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 324,
+      "data": "2026-11-20",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": "Conciência negra"
+    },
+    {
+      "id": 325,
+      "data": "2026-11-20",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": "Conciência negra"
+    },
+    {
+      "id": 326,
+      "data": "2026-11-20",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": "Conciência negra"
+    },
+    {
+      "id": 327,
+      "data": "2026-11-20",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": "Conciência negra"
+    },
+    {
+      "id": 328,
+      "data": "2026-11-20",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Feriado/Férias",
+      "notaComportamento": 0,
+      "obs": "Conciência negra"
+    },
+    {
+      "id": 329,
+      "data": "2026-11-23",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 330,
+      "data": "2026-11-23",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 331,
+      "data": "2026-11-23",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 333,
+      "data": "2026-11-23",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 334,
+      "data": "2026-11-24",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 335,
+      "data": "2026-11-24",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 336,
+      "data": "2026-11-24",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 338,
+      "data": "2026-11-24",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 339,
+      "data": "2026-11-25",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Falta Justificada",
+      "notaComportamento": 0,
+      "obs": "Falecimento do irmão"
+    },
+    {
+      "id": 340,
+      "data": "2026-11-26",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Falta Justificada",
+      "notaComportamento": 0,
+      "obs": "Falecimento do irmão"
+    },
+    {
+      "id": 341,
+      "data": "2026-11-27",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Falta Justificada",
+      "notaComportamento": 0,
+      "obs": "Falecimento do irmão"
+    },
+    {
+      "id": 342,
+      "data": "2026-11-23",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Falta Justificada",
+      "notaComportamento": 0,
+      "obs": "Falecimento do irmão"
+    },
+    {
+      "id": 343,
+      "data": "2026-11-24",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Falta Justificada",
+      "notaComportamento": 0,
+      "obs": "Falecimento do irmão"
+    },
+    {
+      "id": 344,
+      "data": "2026-11-25",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 345,
+      "data": "2026-11-25",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 346,
+      "data": "2026-11-25",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 347,
+      "data": "2026-11-25",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 348,
+      "data": "2026-11-26",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 349,
+      "data": "2026-11-26",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 350,
+      "data": "2026-11-26",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 351,
+      "data": "2026-11-26",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 352,
+      "data": "2026-11-27",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 353,
+      "data": "2026-11-27",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 354,
+      "data": "2026-11-27",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 355,
+      "data": "2026-11-27",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Falta Justificada",
+      "notaComportamento": 0,
+      "obs": "Falecimento do irmão"
+    },
+    {
+      "id": 356,
+      "data": "2026-11-27",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 357,
+      "data": "2026-11-30",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 358,
+      "data": "2026-11-30",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 359,
+      "data": "2026-11-30",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 360,
+      "data": "2026-11-30",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 361,
+      "data": "2026-11-30",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 362,
+      "data": "2026-12-01",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 363,
+      "data": "2026-12-01",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 364,
+      "data": "2026-12-01",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 365,
+      "data": "2026-12-01",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    },
+    {
+      "id": 366,
+      "data": "2026-12-01",
+      "colaborador": "Peterson",
+      "turno": "1º Turno",
+      "status": "Presente",
+      "notaComportamento": 5,
+      "obs": ""
+    }
+  ],
+  "inventarios": [
+    {
+      "id": 1,
+      "data": "2026-08-18",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Peterson",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 2,
+      "data": "2026-08-19",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Peterson",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 3,
+      "data": "2026-08-20",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": "Verônica trocou cargas de 2000 canetas com o Maike"
+    },
+    {
+      "id": 4,
+      "data": "2026-08-21",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 5,
+      "data": "2026-08-24",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 6,
+      "data": "2026-08-25",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 7,
+      "data": "2026-08-26",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 8,
+      "data": "2026-08-27",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 9,
+      "data": "2026-08-28",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 10,
+      "data": "2026-08-31",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 11,
+      "data": "2026-09-01",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 12,
+      "data": "2026-09-02",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 13,
+      "data": "2026-09-03",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 14,
+      "data": "2026-09-04",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 15,
+      "data": "2026-09-08",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 16,
+      "data": "2026-09-09",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 17,
+      "data": "2026-09-10",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 18,
+      "data": "2026-09-11",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 19,
+      "data": "2026-09-14",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 20,
+      "data": "2026-09-15",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 21,
+      "data": "2026-09-16",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 22,
+      "data": "2026-09-17",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 23,
+      "data": "2026-09-18",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 24,
+      "data": "2026-09-21",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 25,
+      "data": "2026-09-22",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 26,
+      "data": "2026-09-23",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 27,
+      "data": "2026-09-24",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 28,
+      "data": "2026-09-25",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 29,
+      "data": "2026-09-28",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 30,
+      "data": "2026-09-29",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 31,
+      "data": "2026-09-30",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 32,
+      "data": "2026-10-01",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 33,
+      "data": "2026-10-02",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 34,
+      "data": "2026-10-05",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 35,
+      "data": "2026-10-06",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 36,
+      "data": "2026-10-07",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 37,
+      "data": "2026-10-08",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 38,
+      "data": "2026-10-09",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 40,
+      "data": "2026-10-13",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 41,
+      "data": "2026-10-14",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 42,
+      "data": "2026-10-12",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 43,
+      "data": "2026-10-15",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 44,
+      "data": "2026-10-16",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 47,
+      "data": "2026-10-21",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 49,
+      "data": "2026-10-22",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 50,
+      "data": "2026-10-19",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 51,
+      "data": "2026-10-20",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 52,
+      "data": "2026-10-23",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 53,
+      "data": "2026-10-26",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 54,
+      "data": "2026-10-28",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 55,
+      "data": "2026-10-29",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 56,
+      "data": "2026-10-27",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Verônica",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 57,
+      "data": "2026-10-30",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 58,
+      "data": "2026-11-03",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 59,
+      "data": "2026-11-04",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 60,
+      "data": "2026-11-05",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 61,
+      "data": "2026-11-06",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 62,
+      "data": "2026-11-09",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 63,
+      "data": "2026-11-10",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 64,
+      "data": "2026-11-11",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson",
+        "Peterson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 65,
+      "data": "2026-11-12",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson",
+        "Peterson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 66,
+      "data": "2026-11-13",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson",
+        "Peterson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 67,
+      "data": "2026-11-16",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson",
+        "Peterson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 68,
+      "data": "2026-11-17",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson",
+        "Peterson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 69,
+      "data": "2026-11-18",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson",
+        "Peterson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 70,
+      "data": "2026-11-19",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson",
+        "Peterson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 71,
+      "data": "2026-11-23",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson",
+        "Peterson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 72,
+      "data": "2026-11-24",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 73,
+      "data": "2026-11-25",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 74,
+      "data": "2026-11-26",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 75,
+      "data": "2026-11-27",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 76,
+      "data": "2026-11-30",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    },
+    {
+      "id": 77,
+      "data": "2026-12-01",
+      "refPlanejadas": 30,
+      "refContadas": 30,
+      "participantes": [
+        "Dalison",
+        "Luiz",
+        "Clebson"
+      ],
+      "status": "Concluído",
+      "obs": ""
+    }
+  ],
+  "tarefas": [
+    {
+      "id": 1,
+      "data": "2026-08-24",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "descricao": "Abastecimento de pick master",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": "8 produtos trocados + 10 abastecido"
+    },
+    {
+      "id": 2,
+      "data": "2026-08-26",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "descricao": "Transferir paletes do lado impar da rua 7  e lado par da rua 8 paa a possível manutenção das longarinas",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 3,
+      "data": "2026-09-10",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "descricao": "Armazenou container",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 4,
+      "data": "2026-09-09",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "descricao": "Auditou container",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 5,
+      "data": "2026-09-09",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "descricao": "Transferiu 4 palates de eletrônicos para a área de eletrônicos (Rua 9 até 13)",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 6,
+      "data": "2026-09-10",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "descricao": "Fez busca nos endreços de histórico do produto 92910-134",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 7,
+      "data": "2026-09-10",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "descricao": "Armazenou container",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 8,
+      "data": "2026-09-10",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "descricao": "Auditou container",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 9,
+      "data": "2026-09-14",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "descricao": "Ajustes do pick master",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 10,
+      "data": "2026-09-15",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "descricao": "Abasteceu 12 produtos do pick master",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 11,
+      "data": "2026-09-15",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "descricao": "Auditoria de posições vazias rua 7 e 8 ",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 12,
+      "data": "2026-09-17",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "descricao": "Abasteceu 13 posições + 8 Trocas de pick master",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 13,
+      "data": "2026-09-18",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "descricao": "Abasteceu 8 posições e trocou 9",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 14,
+      "data": "2026-09-22",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "descricao": "Abasteceu 5 posições e trocou 5 posições do pick master",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 15,
+      "data": "2026-09-23",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "descricao": "Trocou 5 e abasteceu 7 pick master",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 16,
+      "data": "2026-09-29",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "descricao": "Ajudou o pessoal das longarinas",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 17,
+      "data": "2026-10-06",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "descricao": "Trocou e abasteceu 5 pick master",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 18,
+      "data": "2026-10-07",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "descricao": "Transferiu 36 paletes de eletrônicos da rua 8 para a as ruas 09 até 13",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 19,
+      "data": "2026-10-07",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processamento de devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 20,
+      "data": "2026-10-08",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processamento de devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 21,
+      "data": "2026-10-06",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processamento de devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 22,
+      "data": "2026-10-05",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processamento de devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 23,
+      "data": "2026-10-02",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "descricao": "Processamento de devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 24,
+      "data": "2026-10-01",
+      "colaborador": "Dalison",
+      "turno": "2º Turno",
+      "descricao": "Processamento de devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 25,
+      "data": "2026-10-09",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processamento de devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 26,
+      "data": "2026-10-09",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "descricao": "Pegou refil",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 27,
+      "data": "2026-10-13",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 28,
+      "data": "2026-10-14",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 29,
+      "data": "2026-10-15",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 30,
+      "data": "2026-10-16",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 31,
+      "data": "2026-10-19",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 32,
+      "data": "2026-10-20",
+      "colaborador": "Luiz",
+      "turno": "2º Turno",
+      "descricao": "Guardou Bamko",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 33,
+      "data": "2026-10-20",
+      "colaborador": "Clebson",
+      "turno": "3º Turno",
+      "descricao": "Guardou Bamko",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 37,
+      "data": "2026-10-23",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 38,
+      "data": "2026-10-26",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 39,
+      "data": "2026-10-22",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 40,
+      "data": "2026-10-21",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 41,
+      "data": "2026-10-20",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 42,
+      "data": "2026-10-27",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 43,
+      "data": "2026-10-28",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 44,
+      "data": "2026-10-29",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 45,
+      "data": "2026-10-30",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 46,
+      "data": "2026-11-03",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 47,
+      "data": "2026-11-04",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 48,
+      "data": "2026-11-05",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 49,
+      "data": "2026-11-06",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 50,
+      "data": "2026-11-09",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 51,
+      "data": "2026-11-10",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 52,
+      "data": "2026-11-11",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 53,
+      "data": "2026-11-12",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 54,
+      "data": "2026-11-13",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 55,
+      "data": "2026-11-16",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 56,
+      "data": "2026-11-17",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 57,
+      "data": "2026-11-18",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 58,
+      "data": "2026-11-19",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 59,
+      "data": "2026-11-23",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 60,
+      "data": "2026-11-30",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    },
+    {
+      "id": 61,
+      "data": "2026-12-01",
+      "colaborador": "Maike Jones",
+      "turno": "1º Turno",
+      "descricao": "Processou devoluções",
+      "status": "Concluída",
+      "notaQualidade": 5,
+      "obs": ""
+    }
+  ],
+  "config": {
+    "inicio": "2026-12-01",
+    "fim": "2026-12-01",
+    "diasUteis": 1,
+    "periodoInicio": "",
+    "periodoFim": ""
+  },
+  "salvoEm": "2026-12-02T02:27:13.929Z"
+}

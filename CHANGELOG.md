@@ -8,6 +8,18 @@ no rodapé da barra lateral), incrementando o último número a cada modificaç�
 
 ---
 
+## [01.01.09]
+
+### Changed
+- **Nova identidade visual**, alinhada à do CIRX e do OCE: fonte Segoe UI (sem fontes externas), paleta azul e verde, barra de gradiente no topo, cartões e botões com cantos arredondados, menu lateral claro e listras decorativas substituídas por gradiente azul-verde.
+- **Dashboard abre em Lista por padrão** (antes, Cards). O seletor “Exibir em cards / Exibir em lista” continua disponível.
+- Conteúdo das telas ocupa **toda a largura** da janela (antes limitado a 1.180 px).
+
+### Added
+- **Histórico de versões em popup**: clicar na versão (rodapé do menu lateral) abre uma janela centralizada com as mudanças de cada versão. Fecha por botão, Esc ou clique fora.
+
+---
+
 ## [01.01.08]
 
 ### Added
